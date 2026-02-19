@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Nunito", sans-serif;
+  background: #f1f1f1;
+}
+
+
+.MuiBadge-badge{background: red !important;}
+
+
+@keyframes rainbow {
+  0%   { color: #ff0000; }   /* red */
+  16%  { color: #ff7f00; }   /* orange */
+  33%  { color: #ffff00; }   /* yellow */
+  50%  { color: #00ff00; }   /* green */
+  66%  { color: #0000ff; }   /* blue */
+  83%  { color: #4b0082; }   /* indigo */
+  100% { color: #9400d3; }   /* violet */
+}
+
+.rainbow-text {
+  animation: rainbow 2.5s linear infinite;
+}
+
+
+.ReactCollapse--collapse{
+    transition: height 300ms;
+}
+.btn-blue{
+  background: #3872fa !important; color: #fff !important; padding: 8px 20px !important;
+}
+.btn{padding: 8px 10px !important;}
+.btn-sm{background: #00ff00 !important; color: #fff !important; padding: 8px 20px !important;}
+.btn-sm:hover{
+  background: #53c14d !important;
+
+}
+.btn-blue:hover{
+  background: #96b5ff !important;
+
+}
+
+a.active button{background: #ccc;}
+
+.MuiButton-icon svg{font-size: 27px !important;}
+
+.MuiAppBar-colorPrimary{background: #e6e6e6 !important;}
+
